@@ -1,0 +1,142 @@
+<!DOCTYPE html  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>ZCL_SD_001_SO_APPROVAL========CU</title>
+<meta name="GENERATOR" content="AB4Editor Control" />
+<style type="text/css">
+SPAN {
+font-family: "Courier New";
+font-size: 10pt;
+color: #000000;
+background: #FFFFFF;
+}
+.L0S33 {
+color: #4DA619;
+}
+.L0S52 {
+color: #0000FF;
+}
+.L0S55 {
+color: #800080;
+}
+.L0S70 {
+color: #808080;
+}
+</style>
+</head>
+<body>
+<span><span class="L0S52">class&nbsp;</span>ZCL_SD_001_SO_APPROVAL&nbsp;<span class="L0S52">definition</span><br>
+&nbsp;&nbsp;<span class="L0S52">public</span><br>
+&nbsp;&nbsp;final<br>
+&nbsp;&nbsp;<span class="L0S52">create&nbsp;</span><span class="L0S52">public&nbsp;</span><span class="L0S55">.</span><br>
+<br>
+<span class="L0S52">public&nbsp;</span><span class="L0S52">section</span><span class="L0S55">.</span><br>
+<br>
+&nbsp;&nbsp;<span class="L0S52">interfaces&nbsp;</span>BI_OBJECT&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">interfaces&nbsp;</span>BI_PERSISTENT&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">interfaces&nbsp;</span>IF_WORKFLOW&nbsp;<span class="L0S55">.</span><br>
+<br>
+&nbsp;&nbsp;<span class="L0S52">types</span><span class="L0S55">:</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">BEGIN&nbsp;</span><span class="L0S52">OF&nbsp;</span>ty_pending<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vbeln&nbsp;<span class="L0S52">TYPE&nbsp;</span>vbak<span class="L0S70">-</span>vbeln<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zdctp&nbsp;<span class="L0S52">TYPE&nbsp;</span>vbak<span class="L0S70">-</span>auart<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ernam&nbsp;<span class="L0S52">TYPE&nbsp;</span>vbak<span class="L0S70">-</span>ernam<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;erdat&nbsp;<span class="L0S52">TYPE&nbsp;</span>vbak<span class="L0S70">-</span>erdat<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid1&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_so_wf_log<span class="L0S70">-</span>zuid1<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid2&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_so_wf_log<span class="L0S70">-</span>zuid2<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid3&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_so_wf_log<span class="L0S70">-</span>zuid3<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid4&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_so_wf_log<span class="L0S70">-</span>zuid4<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid5&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_so_wf_log<span class="L0S70">-</span>zuid5<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">END&nbsp;</span><span class="L0S52">OF&nbsp;</span>ty_pending&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">types</span><span class="L0S55">:</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">BEGIN&nbsp;</span><span class="L0S52">OF&nbsp;</span>ty_approval<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zsdtp&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>zsdtp<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;werks&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>werks<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid1&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>zuid1<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid2&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>zuid2<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid3&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>zuid3<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid4&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>zuid4<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;zuid5&nbsp;<span class="L0S52">TYPE&nbsp;</span>zsd_sales_appmtr<span class="L0S70">-</span>zuid5<span class="L0S55">,</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">END&nbsp;</span><span class="L0S52">OF&nbsp;</span>ty_approval&nbsp;<span class="L0S55">.</span><br>
+<br>
+&nbsp;&nbsp;<span class="L0S52">constants&nbsp;</span>GC_US&nbsp;<span class="L0S52">type&nbsp;</span>STRING&nbsp;<span class="L0S52">value&nbsp;</span><span class="L0S33">'US'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">constants&nbsp;</span>GC_APPROVED&nbsp;<span class="L0S52">type&nbsp;</span>STRING&nbsp;<span class="L0S52">value&nbsp;</span><span class="L0S33">'APPROVED'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">constants&nbsp;</span>GC_REJECT&nbsp;<span class="L0S52">type&nbsp;</span>STRING&nbsp;<span class="L0S52">value&nbsp;</span><span class="L0S33">'REJECTED'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">constants&nbsp;</span>GC_WORFLOWID&nbsp;<span class="L0S52">type&nbsp;</span>STRING&nbsp;<span class="L0S52">value&nbsp;</span><span class="L0S33">'WS90000002'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>LV_60_DAYS&nbsp;<span class="L0S52">type&nbsp;</span>T5A4A<span class="L0S70">-</span>DLYDY&nbsp;<span class="L0S52">value&nbsp;</span><span class="L0S33">'60'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>LV_MONTHS&nbsp;<span class="L0S52">type&nbsp;</span>T5A4A<span class="L0S70">-</span>DLYMO&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>LV_SIGNUM&nbsp;<span class="L0S52">type&nbsp;</span>T5A4A<span class="L0S70">-</span><span class="L0S52">SPLIT&nbsp;</span><span class="L0S52">value&nbsp;</span><span class="L0S33">'-'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>LV_YEARS&nbsp;<span class="L0S52">type&nbsp;</span>T5A4A<span class="L0S70">-</span>DLYYR&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>LV_CALC_DATE&nbsp;<span class="L0S52">type&nbsp;</span>P0001<span class="L0S70">-</span>BEGDA&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>LV_DATE&nbsp;<span class="L0S52">type&nbsp;</span>P0001<span class="L0S70">-</span>BEGDA&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-data&nbsp;</span>GC_PENDING&nbsp;<span class="L0S52">type&nbsp;</span>STRING&nbsp;<span class="L0S52">value&nbsp;</span><span class="L0S33">'PENDING'&nbsp;</span>##NO_TEXT<span class="L0S55">.</span><br>
+<br>
+&nbsp;&nbsp;<span class="L0S52">class-methods&nbsp;</span>GET_USER<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">importing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_SALESORDER&nbsp;<span class="L0S52">type&nbsp;</span>VBELN_VA<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_PLANT&nbsp;<span class="L0S52">type&nbsp;</span>LIPS<span class="L0S70">-</span>WERKS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_MATGRP&nbsp;<span class="L0S52">type&nbsp;</span>LIPS<span class="L0S70">-</span>MATKL<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">exporting</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_USER&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_APPR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_FLAG&nbsp;<span class="L0S52">type&nbsp;</span>CHAR1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_TASKLINK&nbsp;<span class="L0S52">type&nbsp;</span>BCSY_TEXT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_KUNNR&nbsp;<span class="L0S52">type&nbsp;</span>KUNAG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_NAME1&nbsp;<span class="L0S52">type&nbsp;</span>NAME1_GP<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_KWMENG&nbsp;<span class="L0S52">type&nbsp;</span>KWMENG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_NETWR&nbsp;<span class="L0S52">type&nbsp;</span>NETWR_AK<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_COMMIT_PENDING&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_REMARKS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_PAYMENT_RECEIPT&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_REMARKS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_PAYMENT_RECEIVED&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_REMARKS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_CREDIT_LIMIT&nbsp;<span class="L0S52">type&nbsp;</span>UKM_CREDIT_LIMIT<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_OVERDUE_AMT&nbsp;<span class="L0S52">type&nbsp;</span>DMBTR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_EXPOSURE_VAL&nbsp;<span class="L0S52">type&nbsp;</span>WRBTR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_REQUESTOR&nbsp;<span class="L0S52">type&nbsp;</span>CHAR100<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_ITEM&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_MATCODE&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-methods&nbsp;</span>GET_APPROVER_REJECTOR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">importing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_SALESORDER&nbsp;<span class="L0S52">type&nbsp;</span>VBELN_VA<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_WI_ID&nbsp;<span class="L0S52">type&nbsp;</span>SWW_WIID&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_QTY_CG&nbsp;<span class="L0S52">type&nbsp;</span>KWMENG&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IT_MATITEM&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_MATCODE&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_NETVALUE&nbsp;<span class="L0S52">type&nbsp;</span>NETWR&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_ITEM&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_MATCODE&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">exporting</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_USER&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_APPR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_USER&nbsp;<span class="L0S52">type&nbsp;</span>CHAR12<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_INITIATOR&nbsp;<span class="L0S52">type&nbsp;</span>CHAR35<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_APPROVER&nbsp;<span class="L0S52">type&nbsp;</span>CHAR35<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_INI&nbsp;<span class="L0S52">type&nbsp;</span>CHAR35<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">changing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!CV_INITIATOR&nbsp;<span class="L0S52">type&nbsp;</span>CHAR12&nbsp;<span class="L0S52">optional&nbsp;</span><span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-methods&nbsp;</span><span class="L0S52">REJECT</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">importing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_SALESORDER&nbsp;<span class="L0S52">type&nbsp;</span>VBAK<span class="L0S70">-</span>VBELN<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IT_USER&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_APPR<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IM_WORKITEM_ID&nbsp;<span class="L0S52">type&nbsp;</span>SWWWIHEAD<span class="L0S70">-</span>WI_ID<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IT_REJECTED_LOG&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_SO_WF_LOG<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_REJ_APP_FLG&nbsp;<span class="L0S52">type&nbsp;</span>CHAR1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_QTY_CG&nbsp;<span class="L0S52">type&nbsp;</span>KWMENG&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IT_MATITEM&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_MATCODE&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_NETVALUE&nbsp;<span class="L0S52">type&nbsp;</span>NETWR&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_ITEM&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_MATCODE&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">exporting</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_REMARKS&nbsp;<span class="L0S52">type&nbsp;</span>CHAR100<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_INITIATOR&nbsp;<span class="L0S52">type&nbsp;</span>CHAR35<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_REJECTOR&nbsp;<span class="L0S52">type&nbsp;</span>CHAR12<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ET_REMARKS&nbsp;<span class="L0S52">type&nbsp;</span>ZSD_T_SO_REMARKS&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-methods&nbsp;</span>GETVALN<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">importing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_AUART&nbsp;<span class="L0S52">type&nbsp;</span>VBAK<span class="L0S70">-</span>AUART&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_WERKS&nbsp;<span class="L0S52">type&nbsp;</span>VBAP<span class="L0S70">-</span>WERKS&nbsp;<span class="L0S52">optional</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">exporting</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!EV_FLAG&nbsp;<span class="L0S52">type&nbsp;</span>ABAP_BOOL<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!ES_APPROVAL&nbsp;<span class="L0S52">type&nbsp;</span>TY_APPROVAL&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-methods&nbsp;</span>PENDING<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">importing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IS_PENDING&nbsp;<span class="L0S52">type&nbsp;</span>TY_PENDING&nbsp;<span class="L0S55">.</span><br>
+&nbsp;&nbsp;<span class="L0S52">class-methods&nbsp;</span>SALEORD_RECHECK<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">importing</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;!IV_VBELN&nbsp;<span class="L0S52">type&nbsp;</span>VBAK<span class="L0S70">-</span>VBELN<br>
+&nbsp;&nbsp;&nbsp;&nbsp;returning<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="L0S52">value</span><span class="L0S55">(</span>RV_FLAG<span class="L0S55">)&nbsp;</span><span class="L0S52">type&nbsp;</span>CHAR1&nbsp;<span class="L0S55">.</span></span>
+</body>
